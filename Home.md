@@ -7,7 +7,8 @@
 
 pod is a object which encapsulates or groups one or more containers (such as Docker containers), with shared storage/network, and a specification for how to run the containers.
 
-(https://github.com/itsnayumst/kuberenetes/wiki)
+![image](https://github.com/itsnayumst/kuberenetes/assets/111217825/9ae369b6-361c-4595-9994-1e2fb0199164)
+
 
 below is the basic structure of pod
 
