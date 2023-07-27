@@ -65,3 +65,29 @@
 
 replicaset is an kubernetes object which is used make your pod highly available and any point time it will make sure sepcified replicas are up and running
 
+basic structure replicaset
+
+`
+         apiVersion: apps/v1
+         kind: ReplicaSet
+         metadata:
+           name: my-rs
+           labels:
+             type: front-end
+         spec:
+           template:
+             metadata:
+               name: my-pod
+               labels:
+                 type: front-end
+             spec:
+              containers:
+                - name: nginx
+                  image: nginx
+           replicas: 6
+           selector:
+             matchLabels:
+               type: front-end`
+
+
+
