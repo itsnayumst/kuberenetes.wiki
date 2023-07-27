@@ -1,8 +1,4 @@
 
-# [Kubernetes]
-
-***
-
 #  POD
 
 *   pod is a object which encapsulates or groups one or more containers (such as Docker containers), with shared storage/network, and a specification for how to run the containers.
