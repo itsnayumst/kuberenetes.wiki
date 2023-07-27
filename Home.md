@@ -187,7 +187,7 @@ when you create replica set , it automatically creates pods
 * if you want play with undo option use below commands
 
          kubectl --record deployment.apps/deployment_name set image deployment.v1.apps/deployemnt_name conatiner_name=deekshithsn/ui
- kubectl --record deployment.apps/deployment_name set image deployment.v1.apps/deployemnt_name conatiner_name=nginx
- kubectl rollout undo deployment deployment_name 
- kubectl rollout undo deployment deployment_name --to-revision=1
+         kubectl --record deployment.apps/deployment_name set image deployment.v1.apps/deployemnt_name conatiner_name=nginx
+         kubectl rollout undo deployment deployment_name 
+         kubectl rollout undo deployment deployment_name --to-revision=1
 
